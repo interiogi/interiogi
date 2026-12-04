@@ -68,8 +68,9 @@ Uma proposta pode ser valiosa sem estar pronta. O importante é **mostrar seu es
 ## 🏗️ Organização no GitHub
 
 - **Este repositório (`interiogi/interiogi`)**: apresentação pública e navegação.
-- **Outros repositórios Interiogi**: código, dados, interfaces e componentes, conforme suas próprias permissões e documentação.
-- **Portal institucional**: experiência de apresentação ao público, distinta deste README.
+- **Backend**: arquitetura e orquestração centralizadas pelo ROC, com componentes especializados conforme suas próprias permissões e documentação.
+- **Frontend**: portal [interiogi.com.br](https://interiogi.com.br); o Diário de Bordo é a interface unificada do frontend.
+- **Outros repositórios Interiogi**: componentes especializados, sujeitos às próprias permissões. Este perfil não expõe conteúdo privado.
 
 Alguns repositórios podem ser privados ou ainda não possuir documentação pública. Não presumimos que exista integração operacional entre eles.
 
